@@ -13,7 +13,7 @@ This portfolio highlights my journey as a **Python Full Stack Developer** and **
 - 🌙 Dark / Light Theme Toggle
 - ✨ Typewriter Animation
 - 🧩 Reusable React Components
-- 📂 Dynamic Data Rendering using `data.js`
+- 📂 Dynamic Data Rendering using `portfolioData.js`
 - 🏆 Certifications Modal Preview
 - 🔍 Project Filtering System
 - 🎨 Modern UI with Glassmorphism Effects
@@ -47,7 +47,7 @@ This portfolio highlights my journey as a **Python Full Stack Developer** and **
 src/
 │
 ├── assets/
-│   ├── profile-pic.jpg
+│   ├── Charan_Teja_PP.png
 │   └── title-pic.jpg
 │
 ├── components/
@@ -64,7 +64,7 @@ src/
 │   └── CertificateModal.jsx
 │
 ├── data/
-│   └── data.js
+│   └── portfolioData.js
 │
 ├── App.jsx
 ├── main.jsx
@@ -220,7 +220,7 @@ This project can be deployed using:
 
 - Snapchat: [Snapchat](https://www.snapchat.com/add/justcalltej2003?share_id=o3MYfXqlpYE&locale=en-IN)
 
--Instagram: [Instagram](https://www.instagram.com/_just_call_me_charan_tej/)
+- Instagram: [Instagram](https://www.instagram.com/_just_call_me_charan_tej/)
 
 # ⭐ If You Like This Project
 

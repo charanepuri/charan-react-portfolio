@@ -1,6 +1,9 @@
 import React from "react";
 
 import profilePic from "../assets/PROFILE_PIC.jpg";
+import CodeAsireInternship from "./CodeAsireInternship";
+import SysslanInternship from "./SysslanInternship";
+import { codeAsireInternship, sysslanInternship } from "../data/portfolioData";
 
 export function AboutSection({ typedText }) {
   return (
@@ -101,6 +104,16 @@ export function InternshipsSection({ experience, onViewCertificate }) {
           <h4>Certificate Link</h4>
           <button className="btn" type="button" onClick={() => onViewCertificate(experience.certificate)}>View Certificate</button>
         </div>
+      </div>
+
+      {/* New CodeAsire Internship */}
+      <div className="resume-content" style={{ marginTop: "2rem" }}>
+        <CodeAsireInternship data={codeAsireInternship} />
+      </div>
+
+      {/* New Sysslan IT Solutions Internship */}
+      <div className="resume-content" style={{ marginTop: "2rem" }}>
+        <SysslanInternship data={sysslanInternship} />
       </div>
     </section>
   );

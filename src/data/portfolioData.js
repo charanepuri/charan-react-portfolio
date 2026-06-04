@@ -280,3 +280,164 @@ export const profileData = {
     { name: "Collaboration", desc: "Experienced in version control and team-based development environments." },
   ],
 };
+
+export const codeAsireInternship = {
+  company: "CodeAsire",
+  role: "Front-End Web Developer Intern",
+  duration: "18 April 2026 – 18 May 2026 (1 Month)",
+  mode: "Remote",
+  summary: "Completed a one-month Front-End Development Internship at CodeAsire, gaining practical experience in building responsive web applications, implementing JavaScript interactivity, developing React applications, and integrating external APIs. The internship provided hands-on exposure to modern web development practices and real-world project workflows.",
+  tasksAndImplementations: [
+    "Built responsive landing pages using HTML5 and CSS3",
+    "Built interactive JavaScript applications",
+    "Built component-based React applications",
+    "Built API-driven web applications with dynamic data rendering",
+    "Developed modern user interfaces with responsive layouts",
+    "Developed reusable React components",
+    "Implemented DOM manipulation and React state management (useState)",
+    "Implemented local storage for persistent data",
+    "Optimized user experience through responsive design and component-based architecture"
+  ],
+  problemsSolved: [
+    "Managing dynamic user-generated content",
+    "Persisting application data across sessions",
+    "Handling asynchronous API requests",
+    "Debugging frontend application issues",
+    "Creating responsive layouts for different screen sizes"
+  ],
+  technologies: ["HTML5", "CSS3", "JavaScript (ES6+)", "React.js", "Fetch API", "LocalStorage", "Git & GitHub", "Vercel", "VS Code"],
+  projects: [
+    {
+      name: "Modern Landing Page",
+      description: "A responsive and modern landing page featuring a navigation bar, hero section, feature cards, and footer.",
+      role: "Designed and developed the complete frontend layout using HTML and CSS.",
+      github: "https://github.com/charanepuri/codeasire-landing-page",
+      linkedin: "https://www.linkedin.com/posts/charan-teja-972aa9231_frontenddevelopment-webdevelopment-html-activity-7453287869407842304-yuHg?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADoBNCYBh01V0moRjH4J7yxRxtf-MNb6vQs"
+    },
+    {
+      name: "JavaScript To-Do Application",
+      description: "Allows users to add, delete, and manage daily tasks with local storage support.",
+      role: "Implemented DOM manipulation, task management functionality, and persistent storage.",
+      github: "https://github.com/charanepuri/codeasire-todo-app",
+      linkedin: "https://www.linkedin.com/posts/charan-teja-972aa9231_javascript-webdevelopment-frontenddeveloper-activity-7454375024431484929-L2u4?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADoBNCYBh01V0moRjH4J7yxRxtf-MNb6vQs"
+    },
+    {
+      name: "React Notes App",
+      description: "A React-based notes management application with dynamic note creation and deletion.",
+      role: "Developed reusable components, managed state using React hooks, and implemented local storage.",
+      github: "https://github.com/charanepuri/codeasire-react-notes-app",
+      linkedin: "https://www.linkedin.com/posts/charan-teja-972aa9231_reactjs-frontenddevelopment-webdevelopment-activity-7455462191056666624-FjiA?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADoBNCYBh01V0moRjH4J7yxRxtf-MNb6vQs"
+    },
+    {
+      name: "GitHub Users Explorer",
+      description: "Fetches and displays GitHub user data dynamically using the GitHub API.",
+      role: "Integrated APIs, implemented loading and error handling, and deployed the application.",
+      github: "https://github.com/charanepuri/codeasire-github-users-app",
+      linkedin: "https://www.linkedin.com/posts/charan-teja-972aa9231_webdevelopment-frontenddevelopment-javascript-activity-7460535626178772993-vTWB?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADoBNCYBh01V0moRjH4J7yxRxtf-MNb6vQs"
+    }
+  ],
+  learnings: [
+    "Improved frontend development skills through practical projects",
+    "Learned modern React development concepts",
+    "Understood API integration and asynchronous JavaScript",
+    "Practiced debugging and troubleshooting real-world issues",
+    "Gained experience with responsive web design",
+    "Learned component-based application architecture",
+    "Improved code organization and maintainability",
+    "Understood deployment workflows using Vercel",
+    "Enhanced problem-solving and analytical thinking skills"
+  ],
+  achievements: [
+    "Successfully completed a one-month Front-End Development Internship",
+    "Built and deployed multiple frontend projects",
+    "Worked with HTML, CSS, JavaScript, React.js, and APIs",
+    "Implemented dynamic and interactive user interfaces",
+    "Gained practical experience with modern development tools",
+    "Strengthened real-world software development skills"
+  ],
+  documents: {
+    offerLetter: "https://drive.google.com/file/d/1zXfHYfmKReT8b26Y-0nzirHrlq-v-gNY/view?usp=sharing",
+    certificate: "https://drive.google.com/file/d/1JO1kil-9U4L0X_q3mmeGB8ivkEx9eqpc/view?usp=sharing"
+  }
+};
+
+export const sysslanInternship = {
+  company: "Sysslan IT Solutions",
+  role: "Python Development Intern",
+  duration: "25 April 2026 – 25 May 2026",
+  mode: "Remote",
+  summary: "Completed a one-month Python Development Internship focused on programming fundamentals, automation, file handling, and real-world Python applications. Worked on multiple hands-on tasks and mini projects that strengthened problem-solving, coding structure, and practical development skills.",
+  tasksAndImplementations: [
+    "Built structured Python programs using loops, conditions, and functions",
+    "Developed utility tools such as password generators and text analyzers",
+    "Implemented file handling systems for saving and retrieving data",
+    "Created automation scripts for file organization and backup management",
+    "Developed logging systems with date and time tracking",
+    "Implemented CSV data reading and processing",
+    "Performed basic web scraping using BeautifulSoup"
+  ],
+  problemsSolved: [
+    "Automated repetitive file management tasks",
+    "Organized and processed structured data efficiently",
+    "Improved data storage and retrieval using file handling",
+    "Simplified daily task management using Python scripts",
+    "Generated reports and analyzed numerical data dynamically"
+  ],
+  technologies: ["Python", "File Handling", "CSV Module", "BeautifulSoup", "Requests Library", "OS Module", "Shutil Module", "Datetime Module"],
+  projects: [
+    {
+      name: "Level 1 – Basic Logic & Structured Thinking",
+      description: "3×3 Grid Display, Number Search in Grid, Row-wise Sum Calculation, Unique Number Validation.",
+      role: "Developed Python programs focusing on logical thinking, loops, and conditional statements.",
+      github: "https://github.com/charanepuri/python-internship-sysslan-level1",
+      linkedin: "https://www.linkedin.com/posts/charan-teja-972aa9231_sysslanitsolutions-sysslan-sysslanprojects-activity-7456549350169550848-MOy6?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADoBNCYBh01V0moRjH4J7yxRxtf-MNb6vQs"
+    },
+    {
+      name: "Level 2 – Core Python Programs",
+      description: "Email Validator, Password Generator, Text Analyzer, Fibonacci Sequence Generator.",
+      role: "Built utility-based Python applications using string manipulation and functions.",
+      github: "https://github.com/charanepuri/python-internship-sysslan-level2",
+      linkedin: "https://www.linkedin.com/posts/charan-teja-972aa9231_sysslanitsolutions-sysslan-sysslanprojects-activity-7457998905675264000-08wF?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADoBNCYBh01V0moRjH4J7yxRxtf-MNb6vQs"
+    },
+    {
+      name: "Level 3 – File Handling & Automation",
+      description: "Record Management System, File Save & Retrieve System, File Reader, Log File System.",
+      role: "Implemented file handling and data storage systems using Python.",
+      github: "https://github.com/charanepuri/python-internship-sysslan-level3",
+      linkedin: "https://www.linkedin.com/posts/charan-teja-972aa9231_sysslanitsolutions-sysslan-sysslanprojects-activity-7459448470882525184-O8-I?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADoBNCYBh01V0moRjH4J7yxRxtf-MNb6vQs"
+    },
+    {
+      name: "Level 4 – Beginner Automation & Data Handling",
+      description: "File Organizer Automation, Student Report Generator, Daily Task Manager, Data Analysis from Files.",
+      role: "Developed automation scripts and data processing utilities.",
+      github: "https://github.com/charanepuri/python-internship-sysslan-level4",
+      linkedin: "https://www.linkedin.com/posts/charan-teja-972aa9231_sysslanitsolutions-sysslan-sysslanprojects-activity-7461260392325951488-deFj?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADoBNCYBh01V0moRjH4J7yxRxtf-MNb6vQs"
+    },
+    {
+      name: "Level 5 – Real-World Python Projects",
+      description: "Web Scraping using BeautifulSoup, CSV Data Handling, Automated Backup Script, Mini Utility Tool.",
+      role: "Worked on practical Python applications and automation concepts.",
+      github: "https://github.com/charanepuri/python-internship-sysslan-level5",
+      linkedin: "https://www.linkedin.com/posts/charan-teja-972aa9231_sysslanitsolutions-sysslan-sysslanprojects-activity-7463072351673561088-LM8R?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADoBNCYBh01V0moRjH4J7yxRxtf-MNb6vQs"
+    }
+  ],
+  learnings: [
+    "Improved Python programming and backend development skills",
+    "Learned structured project organization and clean coding practices",
+    "Understood real-world file handling and automation workflows",
+    "Practiced debugging, logical thinking, and problem-solving",
+    "Gained experience with web scraping and CSV processing",
+    "Strengthened confidence in building practical Python applications"
+  ],
+  achievements: [
+    "Successfully completed all 5 internship levels",
+    "Built multiple Python mini projects and automation tools",
+    "Maintained project documentation and GitHub repositories",
+    "Improved coding consistency and development workflow",
+    "Shared project progress and learning journey on LinkedIn"
+  ],
+  documents: {
+    offerLetter: "https://drive.google.com/file/d/1cckcRsV_PRCJv-O6aaa-3yDLOVCWef0o/view?usp=sharing",
+    certificate: "https://drive.google.com/file/d/1fAOwKBoBVy1Gpo3lu0gOKrvIhkA5MJ90/view?usp=sharing"
+  }
+};

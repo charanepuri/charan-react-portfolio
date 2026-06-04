@@ -1,4 +1,7 @@
 import React from "react";
+import CodeAsireInternship from "./CodeAsireInternship";
+import SysslanInternship from "./SysslanInternship";
+import { codeAsireInternship, sysslanInternship } from "../data/portfolioData";
 
 export default function InternshipsSection({ experience, onViewCertificate }) {
   const previewUrl = `https://drive.google.com/file/d/${experience.certificateFileId}/preview`;
@@ -74,6 +77,16 @@ export default function InternshipsSection({ experience, onViewCertificate }) {
             View Certificate
           </button>
         </div>
+      </div>
+
+      {/* New CodeAsire Internship */}
+      <div className="resume-content" style={{ marginTop: "2rem" }}>
+        <CodeAsireInternship data={codeAsireInternship} />
+      </div>
+
+      {/* New Sysslan IT Solutions Internship */}
+      <div className="resume-content" style={{ marginTop: "2rem" }}>
+        <SysslanInternship data={sysslanInternship} />
       </div>
     </section>
   );

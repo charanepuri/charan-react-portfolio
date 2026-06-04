@@ -90,6 +90,8 @@ src/
 ## 💼 Internship Section
 
 - SaiKet Systems Internship
+- CodeAsire Internship
+- Sysslan IT Solutions Internship
 - Internship projects
 - Technologies used
 - Learning outcomes
@@ -114,6 +116,15 @@ Includes multiple real-world projects like:
 - Deep Translator App
 - Recipe Finder Web App
 - Document Chatting using LLMs
+- Modern Landing Page
+- JavaScript To-Do Application
+- React Notes App
+- GitHub Users Explorer
+- Sysslan Level 1 – Basic Logic
+- Sysslan Level 2 – Core Python Programs
+- Sysslan Level 3 – File Handling & Automation
+- Sysslan Level 4 – Beginner Automation
+- Sysslan Level 5 – Real-World Python Projects
 
 ## 🏆 Certifications Section
 
